@@ -8,7 +8,3 @@ TW8035 can be used in two ways.
 
 Both methods use serial communication. However, I this it would be
 easier to use our SDK.
-
-
-
-How to use :
